@@ -1,20 +1,20 @@
-Value Propositions:
-Help indicate employers that are will to take new immigrants with language difficulty
-Interface in Chinese, easier to use
-A program to match your background with the employers in needed
-Faster offer from employers, with either a trial period some pay cut
-Offer employer comments on your work during the trial period
+# Value Propositions:
+* Help indicate employers that are will to take new immigrants with language difficulty
+* Interface in Chinese, easier to use
+* A program to match your background with the employers in needed
+* faster offer from employers, with either a trial period some pay cut
+* Offer employer comments on your work during the trial period
 
-Customer Relationships:
-Self-service through a job posting web page
-Intermediate communicator between new immigrants and employers
-Personal Assistance:One-to-One mentoring new immigrant in job searching and language training
+# Customer Relationships:
+* Self-service through a job posting web page
+* Intermediate communicator between new immigrants and employers
+* Personal Assistance:One-to-One mentoring new immigrant in job searching and language training
 
-Customer Segments:
-New Immigrants with high education background or rich work experience, but couldn¡¯t find a suitable job due to language or cultural difficulties.
+# Customer Segments:
+* New Immigrants with high education background or rich work experience, but couldn¡¯t find a suitable job due to language or cultural difficulties.
 
-Revenue Streams:
-Advertisement from language schools
-Advertisement from legal assistant firms
-fee from employees and employers, when the matching successfully
-training tuition
+# Revenue Streams:
+* Advertisement from language schools
+* Advertisement from legal assistant firms
+* fee from employees and employers, when the matching successfully
+* training tuition
