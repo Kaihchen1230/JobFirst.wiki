@@ -1,3 +1,4 @@
+![Picture of Business Model Canvas](https://imgur.com/a/PIVI9ik)
 # Value Propositions:
 * Help indicate employers that are will to take new immigrants with language difficulty
 * Interface in Chinese, easier to use
@@ -8,13 +9,14 @@
 # Customer Relationships:
 * Self-service through a job posting web page
 * Intermediate communicator between new immigrants and employers
-* Personal Assistance:One-to-One mentoring new immigrant in job searching and language training
+* Personal Assistance: One-to-One mentoring new immigrant in job searching and language training
 
 # Customer Segments:
-* New Immigrants with high education background or rich work experience, but couldn¡¯t find a suitable job due to language or cultural difficulties.
+* New Immigrants with a high education background or rich work experience, but couldn¡¯t find a suitable job due to language or cultural difficulties.
 
 # Revenue Streams:
 * Advertisement from language schools
 * Advertisement from legal assistant firms
 * fee from employees and employers, when the matching successfully
 * training tuition
+
