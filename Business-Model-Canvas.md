@@ -1,4 +1,4 @@
-![Picture of Business Model Canvas](https://imgur.com/a/PIVI9ik)
+![Picture of Business Model Canvas](https://i.imgur.com/zYoHSK1.jpg)
 
 # Value Propositions:
 What? 
