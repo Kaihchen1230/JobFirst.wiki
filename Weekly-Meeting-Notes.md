@@ -1,1 +1,0 @@
-[Weekly Meeting Note](https://docs.google.com/document/d/1-VFPMK9nWieaNLjsgnRB5KISggtcyTtRdSaLtqQn2hw/edit)
