@@ -1,1 +1,0 @@
-[Imgur](https://i.imgur.com/JmQWfT9.png)
